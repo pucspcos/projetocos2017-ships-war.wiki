@@ -10,3 +10,14 @@ Ships War se trata de um jogo PvP (Player vs Player) local, dividindo o mesmo te
 * Pablo Felicetti
 
 ## Novidades sobre o projeto:
+
+Power Ups gerados aleatoriamente durante o jogo:
+
+![poweruplife](https://user-images.githubusercontent.com/30830456/32487621-5640892e-c391-11e7-8d90-38cbf31e420f.jpg)
+Recupera 20 de vida!
+
+![powerupshooting](https://user-images.githubusercontent.com/30830456/32487637-6307c49c-c391-11e7-95f5-ce8ccc89143b.jpg)
+Dobra a distância do tiro!
+
+![powerupmovement](https://user-images.githubusercontent.com/30830456/32487642-684770a6-c391-11e7-9f37-7c6e367ba1f8.jpg)
+Dobra a velocidade de movimento!
