@@ -11,11 +11,11 @@ Ships War se trata de um jogo PvP (Player vs Player) local, dividindo o mesmo te
 
 ## Novidades sobre o projeto:
 
-# Câmera de jogo em terceira pessoa e tela Split Screen:
+### Câmera de jogo em terceira pessoa e tela Split Screen:
 
 ![game2](https://user-images.githubusercontent.com/30830376/32464756-38389656-c328-11e7-92d7-a99ec3b125a2.png)
 
-# Power Ups gerados aleatoriamente durante o jogo:
+### Power Ups gerados aleatoriamente durante o jogo:
 
 ![poweruplife](https://user-images.githubusercontent.com/30830456/32487621-5640892e-c391-11e7-8d90-38cbf31e420f.jpg)
 
